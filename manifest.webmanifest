@@ -1,0 +1,25 @@
+{
+  "name": "키디언 발차기!!",
+  "short_name": "키디언 발차기",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#211a30",
+  "theme_color": "#211a30",
+  "icons": [
+    {
+      "src": "./assets/kick-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/kick-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
